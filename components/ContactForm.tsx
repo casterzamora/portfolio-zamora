@@ -80,7 +80,7 @@ export default function ContactForm() {
           </button>
         </div>
 
-        {status === 'success' && <p className="text-green-400">Message sent — I'll reply soon.</p>}
+        {status === 'success' && <p className="text-green-400">Message sent — I&apos;ll reply soon.</p>}
         {status === 'error' && <p className="text-red-400">Error sending message: {error}</p>}
       </form>
     </section>
