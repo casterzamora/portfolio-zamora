@@ -4,7 +4,6 @@
   "devCommand": "next dev",
   "framework": "nextjs",
   "installCommand": "npm install",
-  "functions": {},
   "headers": [
     {
       "source": "/(.*)",
